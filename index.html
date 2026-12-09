@@ -817,7 +817,7 @@
                         تطبيق أندرويد يتيح لك التعامل مع روابط المحتوى الصوتي من Suno، واستعراض الملفات الصوتية المتاحة، وتنزيلها وحفظها في مكتبة التطبيق ومشاركتها.
                     </p>
                     <div class="hero-actions">
-                        <a href="https://github.com/Servicesgeneral/Sunw3/raw/main/WavePulse-debug.apk" class="btn-primary-apk" id="downloadBtn" download="WavePulse-debug.apk">
+                        <a href="https://github.com/Servicesgeneral/suno-songs-downloader/releases/download/v1.1.0/WavePulse-release.apk" class="btn-primary-apk" id="downloadBtn" download="WavePulse-release.apk">
                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M12 3v12"></path>
                                 <path d="m7 10 5 5 5-5"></path>
@@ -1728,7 +1728,7 @@
         // Track intent to download, not a completed download or installation.
         document.getElementById('downloadBtn').addEventListener('click', function () {
             gtag('event', 'apk_download_click', {
-                file_name: 'WavePulse-debug.apk',
+                file_name: 'WavePulse-release.apk',
                 link_url: this.href
             });
         });
