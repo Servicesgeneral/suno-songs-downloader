@@ -866,10 +866,10 @@ html[data-theme="light"] .supported-strip .chip.main{color:#fff}
                         </a>
                     </div>
                     <div class="supported-strip" aria-label="المنصات المدعومة">
-                        <span class="chip main">🎵 Suno — الأساسي</span>
-                        <span class="chip">المقاطع الصوتية</span>
-                        <span class="chip">منصات التواصل الاجتماعي المدعومة</span>
-                        <span class="chip">مشاركة الملفات</span>
+                        <span class="chip main" id="chipSuno">🎵 Suno — الأساسي</span>
+                        <span class="chip" id="chipAudio">المقاطع الصوتية</span>
+                        <span class="chip" id="chipSocial">منصات التواصل الاجتماعي المدعومة</span>
+                        <span class="chip" id="chipShare">مشاركة الملفات</span>
                     </div>
                 </div>
 
@@ -1691,6 +1691,9 @@ html[data-theme="light"] .supported-strip .chip.main{color:#fff}
                 heroTitle.appendChild(document.createTextNode(dict.heroRest));
 
                 document.getElementById("heroDesc").textContent = dict.heroDesc;
+                const CHIPS={ar:["🎵 Suno — الأساسي","المقاطع الصوتية","منصات التواصل الاجتماعي المدعومة","مشاركة الملفات"],en:["🎵 Suno — Primary","Audio tracks","Supported social media platforms","File sharing"],tr:["🎵 Suno — Birincil","Ses parçaları","Desteklenen sosyal medya platformları","Dosya paylaşımı"],ru:["🎵 Suno — Основной","Аудиотреки","Поддерживаемые соцсети","Обмен файлами"],fr:["🎵 Suno — Principal","Pistes audio","Plateformes sociales prises en charge","Partage de fichiers"],es:["🎵 Suno — Principal","Pistas de audio","Plataformas sociales compatibles","Compartir archivos"],bn:["🎵 Suno — প্রধান","অডিও ট্র্যাক","সমর্থিত সোশ্যাল মিডিয়া প্ল্যাটফর্ম","ফাইল শেয়ারিং"]};
+                const chips=CHIPS[chosen]||CHIPS.en;
+                ["chipSuno","chipAudio","chipSocial","chipShare"].forEach((id,i)=>{const el=document.getElementById(id); if(el) el.textContent=chips[i];});
                 document.getElementById("downloadText").textContent = dict.downloadText;
                 document.getElementById("exploreText").textContent = dict.exploreText;
                 document.getElementById("showcaseTitle").textContent = dict.showcaseTitle;
