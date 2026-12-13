@@ -754,6 +754,16 @@
             }
         }
     </style>
+<style>
+.hero{position:relative;overflow:hidden}
+.social-bg-icons{position:absolute;inset:0;pointer-events:none;z-index:0}
+.social-bg-icons span{position:absolute;display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:16px;font-size:24px;font-weight:800;color:#fff;opacity:.16;transform:rotate(-8deg)}
+.hero-grid{position:relative;z-index:1}
+.supported-strip{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.supported-strip .lbl{font-weight:700;opacity:.85}
+.supported-strip .chip{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:999px;border:1px solid rgba(128,128,128,.35);font-size:14px;font-weight:600}
+.supported-strip .chip.main{background:#7c3aed;color:#fff;border-color:#7c3aed}
+</style>
 </head>
 <body>
     <div class="ambient-bg" aria-hidden="true">
@@ -809,13 +819,22 @@
     <main>
         <!-- Hero Section -->
         <section class="hero">
+            <div class="social-bg-icons" aria-hidden="true">
+                <span style="top:6%;right:4%;background:#ff0000">▶</span>
+                <span style="top:18%;left:3%;background:#000">♪</span>
+                <span style="top:55%;right:2%;background:#e1306c">◎</span>
+                <span style="top:72%;left:5%;background:#1877f2">f</span>
+                <span style="top:38%;left:46%;background:#000">𝕏</span>
+                <span style="top:84%;right:38%;background:#ff5500">☁</span>
+                <span style="top:10%;left:38%;background:#7c3aed;opacity:.28;width:64px;height:64px;font-size:28px">S</span>
+            </div>
             <div class="container hero-grid">
                 <div class="reveal is-visible">
                     <h1 class="hero-title" id="heroTitle">
                         <span class="accent-text">تنزيل أغاني سونو</span> بسهولة مع WavePulse
                     </h1>
                     <p class="hero-desc" id="heroDesc">
-                        تطبيق أندرويد يتيح لك التعامل مع روابط المحتوى الصوتي من Suno، واستعراض الملفات الصوتية المتاحة، وتنزيلها وحفظها في مكتبة التطبيق ومشاركتها.
+                        تطبيق أندرويد لتنزيل أغاني Suno بشكل أساسي، وتنزيل الأغاني والمقاطع الصوتية من منصات التواصل الاجتماعي، وحفظها في مكتبة التطبيق ومشاركتها بسهولة.
                     </p>
                     <div class="hero-actions">
                         <a href="https://github.com/Servicesgeneral/suno-songs-downloader/releases/download/v1.1.1/WavePulse-release.apk" class="btn-primary-apk" id="downloadBtn" download="WavePulse-release.apk">
@@ -830,6 +849,16 @@
                         <a href="#showcase" class="btn-secondary-link" id="exploreBtn">
                             <span id="exploreText">تعرّف على واجهة التطبيق</span>
                         </a>
+                    </div>
+                    <div class="supported-strip" aria-label="المنصات المدعومة">
+                        <span class="lbl">ينزّل من:</span>
+                        <span class="chip main">🎵 Suno — الأساسي</span>
+                        <span class="chip">▶ يوتيوب</span>
+                        <span class="chip">♪ تيك توك</span>
+                        <span class="chip">◎ إنستغرام</span>
+                        <span class="chip">f فيسبوك</span>
+                        <span class="chip">𝕏 إكس</span>
+                        <span class="chip">☁ منصات التواصل الاجتماعي</span>
                     </div>
                 </div>
 
@@ -938,7 +967,7 @@
                     metaDesc: "تنزيل اغاني سونو مجانا وتحميل الاغاني مجانا بصيغة صوت فقط مع تطبيق WavePulse للأندرويد. تعامل مع روابط سونو، استعرض الملفات الصوتية المتاحة، نزّلها واحفظها في المكتبة وشاركها.",
                     heroHighlight: "تنزيل أغاني سونو",
                     heroRest: " بسهولة مع WavePulse",
-                    heroDesc: "تطبيق أندرويد يتيح لك التعامل مع روابط المحتوى الصوتي من Suno، واستعراض الملفات الصوتية المتاحة، وتنزيلها وحفظها في مكتبة التطبيق ومشاركتها.",
+                    heroDesc: "تطبيق أندرويد لتنزيل أغاني Suno بشكل أساسي، وتنزيل الأغاني والمقاطع الصوتية من منصات التواصل الاجتماعي، وحفظها في مكتبة التطبيق ومشاركتها بسهولة.",
                     downloadText: "تحميل APK",
                     exploreText: "تعرّف على واجهة التطبيق",
                     showcaseTitle: "تعرّف على واجهة التطبيق",
@@ -1008,7 +1037,7 @@
                     metaDesc: "Download Suno songs free with WavePulse for Android. Handle Suno audio links, browse available audio files, download them, save them in the app library, and share.",
                     heroHighlight: "Download Suno Songs",
                     heroRest: " Easily with WavePulse",
-                    heroDesc: "An Android app that lets you handle Suno audio links, browse available audio files, download them, save them in the app library, and share them.",
+                    heroDesc: "An Android app to download Suno songs first and foremost, plus songs and audio from social media platforms, save them in the app library, and share them easily.",
                     downloadText: "Download APK",
                     exploreText: "Explore App Interface",
                     showcaseTitle: "Explore App Interface",
