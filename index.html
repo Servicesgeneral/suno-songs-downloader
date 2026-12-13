@@ -455,6 +455,12 @@
             font-size: 1.02rem;
         }
 
+        /* English gallery uses three distinct screenshots; Arabic keeps all four. */
+        .showcase-grid .phone-card[hidden] { display: none !important; }
+        @media (min-width: 981px) {
+            .showcase-grid.english-screenshots { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+        }
+
         /* Showcase / Real Screenshots */
         .showcase-grid {
             display: grid;
@@ -1670,12 +1676,68 @@ html[data-theme="light"] .site-header .brand-sub-title{color:#6D28D9}
                 });
             }
 
+            // Real app screenshots: Arabic originals and English for every other site language.
+            const englishScreenshotSources = {
+                "screen-download.png": "screen-download-en.jpg",
+                "screen-library.png": "screen-library-en.jpg",
+                "screen-settings.png": "screen-settings-en.jpg"
+            };
+            let screenshotRequest = 0;
+            let englishScreenshotLoad = null;
+
+            function loadEnglishScreenshots() {
+                if (!englishScreenshotLoad) {
+                    englishScreenshotLoad = Promise.all(Object.values(englishScreenshotSources).map((src) =>
+                        new Promise((resolve) => {
+                            const probe = new Image();
+                            probe.onload = () => resolve(true);
+                            probe.onerror = () => resolve(false);
+                            probe.src = src;
+                        })
+                    )).then((results) => {
+                        const ready = results.every(Boolean);
+                        if (!ready) englishScreenshotLoad = null;
+                        return ready;
+                    });
+                }
+                return englishScreenshotLoad;
+            }
+
+            function applyScreenshotLanguage(lang) {
+                const request = ++screenshotRequest;
+                const images = Array.from(document.querySelectorAll(".hero-device img, .phone-screen-wrap img"));
+                const gallery = document.querySelector(".showcase-grid");
+                images.forEach((img) => {
+                    if (!img.dataset.originalScreenshot) img.dataset.originalScreenshot = img.getAttribute("src");
+                });
+
+                function showScreenshots(useEnglish) {
+                    if (request !== screenshotRequest) return;
+                    images.forEach((img) => {
+                        const original = img.dataset.originalScreenshot;
+                        const card = img.closest(".phone-card");
+                        // The English download screenshot also shows the main screen; avoid duplication.
+                        if (original === "screen-light.png" && card) card.hidden = useEnglish;
+                        const target = useEnglish ? (englishScreenshotSources[original] || original) : original;
+                        if (img.getAttribute("src") !== target) img.setAttribute("src", target);
+                    });
+                    if (gallery) gallery.classList.toggle("english-screenshots", useEnglish);
+                }
+
+                if (lang === "ar") {
+                    showScreenshots(false);
+                } else {
+                    loadEnglishScreenshots().then((ready) => showScreenshots(ready));
+                }
+            }
+
             function applyLanguage(lang) {
                 const chosen = SUPPORTED_LANGS.includes(lang) ? lang : "en";
                 const dict = I18N[chosen];
 
                 document.documentElement.setAttribute("lang", chosen);
                 document.documentElement.setAttribute("dir", dict.dir);
+                applyScreenshotLanguage(chosen);
                 document.title = dict.pageTitle;
 
                 const metaDesc = document.getElementById("meta-desc");
