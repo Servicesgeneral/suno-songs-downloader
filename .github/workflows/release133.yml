@@ -1,0 +1,36 @@
+name: Publish WavePulse 1.3.3
+on:
+  push:
+    branches: [publish-wavepulse-133]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check APK, compare certificates and publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          apk=WavePulse-release.apk
+          echo "9fe17e1f263407e6f52cb8cf9077cc9af2a2d363d682b7a510486b99d2289869  $apk" > "$apk.sha256"
+          sha256sum -c "$apk.sha256"
+          signer=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)
+          aapt=$(dirname "$signer")/aapt
+          gh release download v1.3.2 --pattern "$apk" --dir previous
+          for f in "previous/$apk" "$apk"; do
+            "$signer" verify --print-certs "$f" > "$f.cert"
+            grep -F 'certificate SHA-256 digest:' "$f.cert"
+            "$aapt" dump badging "$f" > "$f.info"
+            grep -F "package: name='com.aistudio.wavepulse.k7m4xp'" "$f.info"
+          done
+          diff <(grep -F 'certificate SHA-256 digest:' "previous/$apk.cert") <(grep -F 'certificate SHA-256 digest:' "$apk.cert")
+          grep -F "versionCode='11' versionName='1.3.3'" "$apk.info"
+          gh release create v1.3.3 "$apk" "$apk.sha256" --target b414236d97bc878d663b08f67d58fbd0ab5f99a3 --title 'WavePulse 1.3.3' --notes 'يمكنك الآن مشاركة رابط WavePulse من الإعدادات. بطاقات المشاركة داخل التطبيق وتحليلات Firebase اختيارية ومغلقة افتراضيًا.
+
+          Share WavePulse from Settings. In-app sharing prompts and Firebase Analytics are optional and off by default.' --latest
