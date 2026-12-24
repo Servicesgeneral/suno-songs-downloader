@@ -1841,9 +1841,14 @@ html[data-theme="light"] .site-header .brand-sub-title{color:#6D28D9}
     <script>
         // Track intent to download, not a completed download or installation.
         document.getElementById('downloadBtn').addEventListener('click', function () {
+            var q = new URLSearchParams(window.location.search);
             gtag('event', 'apk_download_click', {
                 file_name: 'WavePulse-release.apk',
-                link_url: this.href
+                link_url: this.href,
+                campaign_source: q.get('utm_source') || '(direct)',
+                campaign_medium: q.get('utm_medium') || '(none)',
+                campaign_name: q.get('utm_campaign') || '(not set)',
+                page_language: document.documentElement.lang || ''
             });
         });
     </script>
