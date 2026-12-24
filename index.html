@@ -823,6 +823,9 @@ html[data-theme="light"] .site-header .brand-sub-title{color:#6D28D9}
                     <option value="fr">Français</option>
                     <option value="es">Español</option>
                     <option value="bn">বাংলা</option>
+                    <option value="ur">اردو</option>
+                    <option value="hi">हिन्दी</option>
+                    <option value="id">Bahasa Indonesia</option>
                 </select>
 
                 <button type="button" id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
@@ -979,7 +982,7 @@ html[data-theme="light"] .site-header .brand-sub-title{color:#6D28D9}
 
     <script>
         (function () {
-            const SUPPORTED_LANGS = ["ar", "en", "tr", "ru", "fr", "es", "bn"];
+            const SUPPORTED_LANGS = ["ar", "en", "tr", "ru", "fr", "es", "bn", "ur", "hi", "id"];
             const STORAGE_LANG_KEY = "wavepulse_lang";
             const STORAGE_THEME_KEY = "wavepulse_theme";
 
@@ -1473,6 +1476,216 @@ html[data-theme="light"] .site-header .brand-sub-title{color:#6D28D9}
                             a: "ডাউনলোড বাটন থেকে APK ফাইল নামান, নোটিফিকেশন বা ফাইল ম্যানেজার থেকে খুলে চাইলে এই উৎস থেকে ইনস্টল করার অনুমতি দিন।"
                         }
                     ]
+                },
+                ur: {
+                    dir: "rtl",
+                    headerTitle: "Suno گانے مفت ڈاؤن لوڈ کریں",
+                    headerSub: "مفت آڈیو ڈاؤن لوڈ",
+                    pageTitle: "Suno گانے مفت ڈاؤن لوڈ کریں — مفت آڈیو ڈاؤن لوڈ",
+                    metaDesc: "WavePulse اینڈرائیڈ ایپ سے Suno گانے مفت ڈاؤن لوڈ کریں۔ Suno آڈیو لنکس استعمال کریں، دستیاب آڈیو فائلیں دیکھیں، ڈاؤن لوڈ کر کے ایپ لائبریری میں محفوظ کریں اور شیئر کریں۔",
+                    heroHighlight: "Suno گانے ڈاؤن لوڈ کریں",
+                    heroRest: " WavePulse کے ساتھ آسانی سے",
+                    heroDesc: "ایک اینڈرائیڈ ایپ جو بنیادی طور پر Suno گانے، اور سوشل میڈیا پلیٹ فارمز سے گانے اور آڈیو ڈاؤن لوڈ کر کے ایپ لائبریری میں محفوظ اور آسانی سے شیئر کرنے کے لیے ہے۔",
+                    downloadText: "APK ڈاؤن لوڈ کریں",
+                    exploreText: "ایپ کا انٹرفیس دیکھیں",
+                    showcaseTitle: "ایپ کا انٹرفیس دیکھیں",
+                    showcaseSub: "اینڈرائیڈ پر WavePulse کی اصل اسکرین شاٹس۔",
+                    capDownload: "مواد ڈاؤن لوڈ اسکرین",
+                    capHome: "ہوم اسکرین",
+                    capLibrary: "فائلوں کی لائبریری",
+                    capSettings: "ایپ کی ترتیبات",
+                    featuresTitle: "ایپ کی خصوصیات",
+                    featuresSub: "Suno لنکس اور محفوظ فائلوں کے لیے عملی آڈیو ٹولز۔",
+                    stepsTitle: "استعمال کا طریقہ",
+                    stepsSub: "شروع کرنے کے تین آسان مراحل۔",
+                    faqTitle: "اکثر پوچھے جانے والے سوالات",
+                    footerPrefix: "جملہ حقوق محفوظ ہیں © WavePulse",
+                    themeAria: "ڈارک اور لائٹ موڈ تبدیل کریں",
+                    langAria: "زبان منتخب کریں",
+                    features: [
+                        { title: "آسان لنک ہینڈلنگ", desc: "Suno آڈیو لنکس جلدی اور براہ راست پیسٹ کریں۔" },
+                        { title: "آسان آڈیو ڈاؤن لوڈ", desc: "دستیاب آڈیو فائلیں واضح اور آسان مراحل میں ڈاؤن لوڈ کریں۔" },
+                        { title: "دستیاب مواد کی جھلک", desc: "محفوظ کرنے سے پہلے دستیاب آڈیو تفصیلات اور اختیارات دیکھیں۔" },
+                        { title: "ایپ لائبریری میں محفوظ کریں", desc: "ڈاؤن لوڈ کی گئی آڈیو فائلیں بلٹ ان لائبریری میں منظم رکھیں۔" },
+                        { title: "آڈیو فائلیں شیئر کریں", desc: "محفوظ آڈیو فائلیں اپنے ڈیوائس کی ایپس سے آسانی سے شیئر کریں۔" },
+                        { title: "آسان انٹرفیس", desc: "تیز رسائی کے لیے صاف اور مرکوز ڈیزائن۔" },
+                        { title: "متعدد اختیارات اور ترتیبات", desc: "ظاہری شکل، زبان اور آڈیو ڈاؤن لوڈ ترجیحات مقرر کریں۔" }
+                    ],
+                    steps: [
+                        "جس آڈیو مواد پر کام کرنا ہے اس کا لنک کاپی کریں۔",
+                        "WavePulse کھولیں اور لنک درج کریں۔",
+                        "دستیاب آڈیو اختیارات دیکھیں، پھر فائل ڈاؤن لوڈ کر کے محفوظ کریں۔"
+                    ],
+                    faqs: [
+                        {
+                            q: "WavePulse کیا ہے؟",
+                            a: "WavePulse ایک آزاد اینڈرائیڈ ایپ ہے جو Suno آڈیو لنکس استعمال کرنے، دستیاب اختیارات دیکھنے، آڈیو فائلیں ڈاؤن لوڈ کرنے، ایپ لائبریری میں محفوظ کرنے اور شیئر کرنے میں مدد دیتی ہے۔"
+                        },
+                        {
+                            q: "ایپ کیسے استعمال کروں؟",
+                            a: "آڈیو لنک کاپی کریں، WavePulse کھول کر لنک درج کریں، پھر آڈیو فائل ڈاؤن لوڈ اور محفوظ کرنے کے دستیاب اختیارات دیکھیں۔"
+                        },
+                        {
+                            q: "کیا ایپ مفت ہے؟",
+                            a: "جی ہاں، آپ APK ڈاؤن لوڈ کر کے ایپ کی دستیاب آڈیو خصوصیات مفت استعمال کر سکتے ہیں۔"
+                        },
+                        {
+                            q: "کیا اکاؤنٹ درکار ہے؟",
+                            a: "لنک درج کرنے اور آڈیو فائلیں ڈاؤن لوڈ کرنے کے لیے اکاؤنٹ بنانا ضروری نہیں۔"
+                        },
+                        {
+                            q: "ڈاؤن لوڈ فائلیں کہاں ملیں گی؟",
+                            a: "محفوظ آڈیو فائلیں ایپ کی فائل لائبریری اور آپ کے ڈیوائس اسٹوریج میں ملیں گی۔"
+                        },
+                        {
+                            q: "فائلیں کیسے شیئر کروں؟",
+                            a: "آپ لائبریری سے Android شیئر مینو کے ذریعے آڈیو فائلیں براہ راست شیئر کر سکتے ہیں۔"
+                        },
+                        {
+                            q: "Android پر ایپ کیسے انسٹال کروں؟",
+                            a: "ڈاؤن لوڈ بٹن سے APK فائل ڈاؤن لوڈ کریں، نوٹیفکیشن یا فائل مینیجر سے کھولیں اور پوچھے جانے پر اس ذریعے سے انسٹال کی اجازت دیں۔"
+                        }
+                    ]
+                },
+                hi: {
+                    dir: "ltr",
+                    headerTitle: "Suno गाने मुफ़्त डाउनलोड करें",
+                    headerSub: "मुफ़्त ऑडियो डाउनलोड",
+                    pageTitle: "Suno गाने मुफ़्त डाउनलोड करें — मुफ़्त ऑडियो डाउनलोड",
+                    metaDesc: "WavePulse Android ऐप से Suno गाने मुफ़्त डाउनलोड करें। Suno ऑडियो लिंक इस्तेमाल करें, उपलब्ध ऑडियो फ़ाइलें देखें, डाउनलोड करके ऐप लाइब्रेरी में सहेजें और साझा करें।",
+                    heroHighlight: "Suno गाने डाउनलोड करें",
+                    heroRest: " WavePulse के साथ आसानी से",
+                    heroDesc: "एक Android ऐप जो मुख्य रूप से Suno गाने, साथ ही सोशल मीडिया प्लेटफ़ॉर्म से गाने और ऑडियो डाउनलोड करके ऐप लाइब्रेरी में सहेजने और आसानी से साझा करने के लिए है।",
+                    downloadText: "APK डाउनलोड करें",
+                    exploreText: "ऐप इंटरफ़ेस देखें",
+                    showcaseTitle: "ऐप इंटरफ़ेस देखें",
+                    showcaseSub: "Android पर WavePulse के असली स्क्रीनशॉट।",
+                    capDownload: "सामग्री डाउनलोड स्क्रीन",
+                    capHome: "होम स्क्रीन",
+                    capLibrary: "फ़ाइल लाइब्रेरी",
+                    capSettings: "ऐप सेटिंग्स",
+                    featuresTitle: "ऐप की विशेषताएँ",
+                    featuresSub: "Suno लिंक और सहेजी फ़ाइलों के लिए व्यावहारिक ऑडियो टूल।",
+                    stepsTitle: "उपयोग कैसे करें",
+                    stepsSub: "शुरू करने के तीन आसान चरण।",
+                    faqTitle: "अक्सर पूछे जाने वाले प्रश्न",
+                    footerPrefix: "सर्वाधिकार सुरक्षित © WavePulse",
+                    themeAria: "डार्क और लाइट मोड बदलें",
+                    langAria: "भाषा चुनें",
+                    features: [
+                        { title: "आसान लिंक हैंडलिंग", desc: "Suno ऑडियो लिंक जल्दी और सीधे पेस्ट करें।" },
+                        { title: "आसान ऑडियो डाउनलोड", desc: "उपलब्ध ऑडियो फ़ाइलें स्पष्ट और आसान चरणों में डाउनलोड करें।" },
+                        { title: "उपलब्ध सामग्री की झलक", desc: "सहेजने से पहले उपलब्ध ऑडियो विवरण और विकल्प देखें।" },
+                        { title: "ऐप लाइब्रेरी में सहेजें", desc: "डाउनलोड की गई ऑडियो फ़ाइलें बिल्ट-इन लाइब्रेरी में व्यवस्थित रखें।" },
+                        { title: "ऑडियो फ़ाइलें साझा करें", desc: "सहेजी ऑडियो फ़ाइलें अपने डिवाइस के ऐप्स से आसानी से साझा करें।" },
+                        { title: "आसान इंटरफ़ेस", desc: "तेज़ पहुँच के लिए साफ़ और केंद्रित डिज़ाइन।" },
+                        { title: "कई विकल्प और सेटिंग्स", desc: "दिखावट, भाषा और ऑडियो डाउनलोड पसंद तय करें।" }
+                    ],
+                    steps: [
+                        "जिस ऑडियो सामग्री पर काम करना है उसका लिंक कॉपी करें।",
+                        "WavePulse खोलें और लिंक दर्ज करें।",
+                        "उपलब्ध ऑडियो विकल्प देखें, फिर फ़ाइल डाउनलोड करके सहेजें।"
+                    ],
+                    faqs: [
+                        {
+                            q: "WavePulse क्या है?",
+                            a: "WavePulse एक स्वतंत्र Android ऐप है जो Suno ऑडियो लिंक इस्तेमाल करने, उपलब्ध विकल्प देखने, ऑडियो फ़ाइलें डाउनलोड करने, ऐप लाइब्रेरी में सहेजने और साझा करने में मदद करता है।"
+                        },
+                        {
+                            q: "ऐप कैसे इस्तेमाल करूँ?",
+                            a: "ऑडियो लिंक कॉपी करें, WavePulse खोलकर लिंक दर्ज करें, फिर ऑडियो फ़ाइल डाउनलोड और सहेजने के उपलब्ध विकल्प देखें।"
+                        },
+                        {
+                            q: "क्या ऐप मुफ़्त है?",
+                            a: "हाँ, आप APK डाउनलोड करके ऐप की उपलब्ध ऑडियो सुविधाएँ मुफ़्त इस्तेमाल कर सकते हैं।"
+                        },
+                        {
+                            q: "क्या खाता ज़रूरी है?",
+                            a: "लिंक दर्ज करने और ऑडियो फ़ाइलें डाउनलोड करने के लिए खाता बनाना ज़रूरी नहीं है।"
+                        },
+                        {
+                            q: "डाउनलोड फ़ाइलें कहाँ मिलेंगी?",
+                            a: "सहेजी ऑडियो फ़ाइलें ऐप की फ़ाइल लाइब्रेरी और आपके डिवाइस स्टोरेज में मिलेंगी।"
+                        },
+                        {
+                            q: "फ़ाइलें कैसे साझा करूँ?",
+                            a: "आप लाइब्रेरी से Android शेयर मेनू के ज़रिए ऑडियो फ़ाइलें सीधे साझा कर सकते हैं।"
+                        },
+                        {
+                            q: "Android पर ऐप कैसे इंस्टॉल करूँ?",
+                            a: "डाउनलोड बटन से APK फ़ाइल डाउनलोड करें, नोटिफ़िकेशन या फ़ाइल मैनेजर से खोलें और पूछे जाने पर इस स्रोत से इंस्टॉल की अनुमति दें।"
+                        }
+                    ]
+                },
+                id: {
+                    dir: "ltr",
+                    headerTitle: "Unduh Lagu Suno Gratis",
+                    headerSub: "Unduhan Audio Gratis",
+                    pageTitle: "Unduh Lagu Suno Gratis — Unduhan Audio Gratis",
+                    metaDesc: "Unduh lagu Suno gratis dengan aplikasi Android WavePulse. Gunakan tautan audio Suno, jelajahi berkas audio yang tersedia, unduh, simpan di pustaka aplikasi, dan bagikan.",
+                    heroHighlight: "Unduh Lagu Suno",
+                    heroRest: " dengan Mudah bersama WavePulse",
+                    heroDesc: "Aplikasi Android untuk mengunduh lagu Suno sebagai yang utama, serta lagu dan audio dari platform media sosial, menyimpannya di pustaka aplikasi, dan membagikannya dengan mudah.",
+                    downloadText: "Unduh APK",
+                    exploreText: "Lihat Antarmuka Aplikasi",
+                    showcaseTitle: "Lihat Antarmuka Aplikasi",
+                    showcaseSub: "Tangkapan layar asli WavePulse di Android.",
+                    capDownload: "Layar Unduh Konten",
+                    capHome: "Layar Utama",
+                    capLibrary: "Pustaka Berkas",
+                    capSettings: "Pengaturan Aplikasi",
+                    featuresTitle: "Fitur Aplikasi",
+                    featuresSub: "Alat audio praktis untuk tautan Suno dan berkas tersimpan.",
+                    stepsTitle: "Cara Menggunakan",
+                    stepsSub: "Tiga langkah sederhana untuk memulai.",
+                    faqTitle: "Pertanyaan yang Sering Diajukan",
+                    footerPrefix: "Hak Cipta Dilindungi © WavePulse",
+                    themeAria: "Ganti mode gelap dan terang",
+                    langAria: "Pilih bahasa",
+                    features: [
+                        { title: "Penanganan Tautan Mudah", desc: "Tempel dan masukkan tautan audio Suno dengan cepat dan langsung." },
+                        { title: "Unduhan Audio Sederhana", desc: "Unduh berkas audio yang tersedia dengan langkah yang jelas dan mudah." },
+                        { title: "Pratinjau Konten Tersedia", desc: "Tinjau detail dan opsi audio yang tersedia sebelum menyimpan." },
+                        { title: "Simpan ke Pustaka Aplikasi", desc: "Simpan berkas audio yang diunduh tetap teratur di pustaka bawaan." },
+                        { title: "Bagikan Berkas Audio", desc: "Bagikan berkas audio tersimpan dengan mudah melalui aplikasi perangkat Anda." },
+                        { title: "Antarmuka Mudah Digunakan", desc: "Desain bersih dan terfokus untuk akses cepat." },
+                        { title: "Beragam Opsi dan Pengaturan", desc: "Atur tampilan, bahasa, dan preferensi unduhan audio." }
+                    ],
+                    steps: [
+                        "Salin tautan konten audio yang ingin Anda gunakan.",
+                        "Buka WavePulse dan masukkan tautannya.",
+                        "Jelajahi opsi audio yang tersedia, lalu unduh dan simpan berkasnya."
+                    ],
+                    faqs: [
+                        {
+                            q: "Apa itu WavePulse?",
+                            a: "WavePulse adalah aplikasi Android independen yang membantu Anda menggunakan tautan audio Suno, menjelajahi opsi yang tersedia, mengunduh berkas audio, menyimpannya di pustaka aplikasi, dan membagikannya."
+                        },
+                        {
+                            q: "Bagaimana cara menggunakan aplikasi?",
+                            a: "Salin tautan audio, buka WavePulse dan masukkan tautannya, lalu jelajahi opsi yang tersedia untuk mengunduh dan menyimpan berkas audio."
+                        },
+                        {
+                            q: "Apakah aplikasi ini gratis?",
+                            a: "Ya, Anda dapat mengunduh APK dan menggunakan fitur audio yang tersedia secara gratis."
+                        },
+                        {
+                            q: "Apakah perlu akun?",
+                            a: "Tidak perlu membuat akun untuk memasukkan tautan dan mengunduh berkas audio."
+                        },
+                        {
+                            q: "Di mana berkas unduhan saya?",
+                            a: "Berkas audio tersimpan dapat ditemukan di pustaka berkas aplikasi dan penyimpanan perangkat Anda."
+                        },
+                        {
+                            q: "Bagaimana cara membagikan berkas?",
+                            a: "Anda dapat membagikan berkas audio tersimpan dari pustaka langsung melalui menu bagikan Android."
+                        },
+                        {
+                            q: "Bagaimana cara memasang aplikasi di Android?",
+                            a: "Unduh berkas APK dengan tombol unduh, buka dari notifikasi atau pengelola berkas, dan izinkan pemasangan dari sumber ini jika diminta."
+                        }
+                    ]
                 }
             };
 
@@ -1761,7 +1974,7 @@ html[data-theme="light"] .site-header .brand-sub-title{color:#6D28D9}
                 heroTitle.appendChild(document.createTextNode(dict.heroRest));
 
                 document.getElementById("heroDesc").textContent = dict.heroDesc;
-                const CHIPS={ar:["🎵 Suno — الأساسي","المقاطع الصوتية","منصات التواصل الاجتماعي المدعومة","مشاركة الملفات"],en:["🎵 Suno — Primary","Audio tracks","Supported social media platforms","File sharing"],tr:["🎵 Suno — Birincil","Ses parçaları","Desteklenen sosyal medya platformları","Dosya paylaşımı"],ru:["🎵 Suno — Основной","Аудиотреки","Поддерживаемые соцсети","Обмен файлами"],fr:["🎵 Suno — Principal","Pistes audio","Plateformes sociales prises en charge","Partage de fichiers"],es:["🎵 Suno — Principal","Pistas de audio","Plataformas sociales compatibles","Compartir archivos"],bn:["🎵 Suno — প্রধান","অডিও ট্র্যাক","সমর্থিত সোশ্যাল মিডিয়া প্ল্যাটফর্ম","ফাইল শেয়ারিং"]};
+                const CHIPS={ar:["🎵 Suno — الأساسي","المقاطع الصوتية","منصات التواصل الاجتماعي المدعومة","مشاركة الملفات"],en:["🎵 Suno — Primary","Audio tracks","Supported social media platforms","File sharing"],tr:["🎵 Suno — Birincil","Ses parçaları","Desteklenen sosyal medya platformları","Dosya paylaşımı"],ru:["🎵 Suno — Основной","Аудиотреки","Поддерживаемые соцсети","Обмен файлами"],fr:["🎵 Suno — Principal","Pistes audio","Plateformes sociales prises en charge","Partage de fichiers"],es:["🎵 Suno — Principal","Pistas de audio","Plataformas sociales compatibles","Compartir archivos"],bn:["🎵 Suno — প্রধান","অডিও ট্র্যাক","সমর্থিত সোশ্যাল মিডিয়া প্ল্যাটফর্ম","ফাইল শেয়ারিং"],ur:["🎵 Suno — بنیادی","آڈیو ٹریکس","تعاون یافتہ سوشل میڈیا پلیٹ فارمز","فائل شیئرنگ"],hi:["🎵 Suno — मुख्य","ऑडियो ट्रैक","समर्थित सोशल मीडिया प्लेटफ़ॉर्म","फ़ाइल शेयरिंग"],id:["🎵 Suno — Utama","Trek audio","Platform media sosial yang didukung","Berbagi berkas"]};
                 const chips=CHIPS[chosen]||CHIPS.en;
                 ["chipSuno","chipAudio","chipSocial","chipShare"].forEach((id,i)=>{const el=document.getElementById(id); if(el) el.textContent=chips[i];});
                 document.getElementById("downloadText").textContent = dict.downloadText;
