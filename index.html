@@ -793,6 +793,21 @@ html[data-theme="light"] .site-header .brand-sub-title{color:#6D28D9}
 @media (max-width:560px){.site-header .brand-logo{gap:7px}.site-header .brand-main-title,.site-header .brand-sub-title{line-height:1.4}.supported-strip .chip{max-width:100%;justify-content:center;text-align:center}}
 *{--shadow-orange:none}
 </style>
+
+<style>
+/* Prominent download CTA + sticky mobile bar */
+.download-cta{display:flex;flex-direction:column;align-items:stretch;gap:8px}
+.btn-primary-apk{justify-content:center;padding:18px 36px;border-radius:16px;font-size:1.13rem;font-weight:800;box-shadow:0 14px 34px rgba(147,51,234,.42)!important}
+.btn-primary-apk svg{width:26px;height:26px;flex:none}
+.download-meta{margin:0;text-align:center;font-size:.88rem;font-weight:600;color:#D8CFEA}
+html[data-theme="light"] .download-meta{color:#4B3566}
+.sticky-download{display:none}
+@media (max-width:768px){
+  body{padding-bottom:92px}
+  .download-cta{width:100%}
+  .sticky-download{display:inline-flex;position:fixed;inset-inline:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:999;padding:16px 20px;font-size:1.08rem}
+}
+</style>
 </head>
 <body>
     <div class="ambient-bg" aria-hidden="true">
@@ -869,14 +884,17 @@ html[data-theme="light"] .site-header .brand-sub-title{color:#6D28D9}
                         تطبيق أندرويد لتنزيل أغاني Suno بشكل أساسي، وتنزيل الأغاني والمقاطع الصوتية من منصات التواصل الاجتماعي، وحفظها في مكتبة التطبيق ومشاركتها بسهولة.
                     </p>
                     <div class="hero-actions">
+                        <div class="download-cta">
                         <a href="https://github.com/Servicesgeneral/suno-songs-downloader/releases/download/v1.3.4/WavePulse-release.apk" class="btn-primary-apk" id="downloadBtn" download="WavePulse-release.apk">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <path d="M12 3v12"></path>
                                 <path d="m7 10 5 5 5-5"></path>
                                 <path d="M5 21h14"></path>
                             </svg>
-                            <span id="downloadText">تحميل APK</span>
+                            <span id="downloadText">حمّل التطبيق الآن</span>
                         </a>
+                        <p class="download-meta" id="downloadMeta">أندرويد • مجاني • 5.6 ميغابايت</p>
+                        </div>
 
                         <a href="#showcase" class="btn-secondary-link" id="exploreBtn">
                             <span id="exploreText">تعرّف على واجهة التطبيق</span>
@@ -996,7 +1014,8 @@ html[data-theme="light"] .site-header .brand-sub-title{color:#6D28D9}
                     heroHighlight: "تنزيل أغاني سونو",
                     heroRest: " بسهولة مع WavePulse",
                     heroDesc: "تطبيق أندرويد لتنزيل أغاني Suno بشكل أساسي، وتنزيل الأغاني والمقاطع الصوتية من منصات التواصل الاجتماعي، وحفظها في مكتبة التطبيق ومشاركتها بسهولة.",
-                    downloadText: "تحميل APK",
+                    downloadText: "حمّل التطبيق الآن",
+                    downloadMeta: "أندرويد • مجاني • 5.6 ميغابايت",
                     exploreText: "تعرّف على واجهة التطبيق",
                     showcaseTitle: "تعرّف على واجهة التطبيق",
                     showcaseSub: "لقطات حقيقية من واجهات WavePulse على أجهزة أندرويد.",
@@ -1066,7 +1085,8 @@ html[data-theme="light"] .site-header .brand-sub-title{color:#6D28D9}
                     heroHighlight: "Download Suno Songs",
                     heroRest: " Easily with WavePulse",
                     heroDesc: "An Android app to download Suno songs first and foremost, plus songs and audio from social media platforms, save them in the app library, and share them easily.",
-                    downloadText: "Download APK",
+                    downloadText: "Download the app now",
+                    downloadMeta: "Android • Free • 5.6 MB",
                     exploreText: "Explore App Interface",
                     showcaseTitle: "Explore App Interface",
                     showcaseSub: "Real screenshots from WavePulse on Android.",
@@ -1136,7 +1156,8 @@ html[data-theme="light"] .site-header .brand-sub-title{color:#6D28D9}
                     heroHighlight: "Suno Şarkılarını İndir",
                     heroRest: " WavePulse ile Kolayca",
                     heroDesc: "Suno ses bağlantılarını yönetmenize, mevcut ses dosyalarını incelemenize, indirip uygulama kitaplığına kaydetmenize ve paylaşmanıza olanak tanıyan Android uygulaması.",
-                    downloadText: "APK İndir",
+                    downloadText: "Uygulamayı şimdi indir",
+                    downloadMeta: "Android • Ücretsiz • 5,6 MB",
                     exploreText: "Uygulama Arayüzünü İncele",
                     showcaseTitle: "Uygulama Arayüzünü İncele",
                     showcaseSub: "WavePulse Android uygulamasından gerçek ekran görüntüleri.",
@@ -1206,7 +1227,8 @@ html[data-theme="light"] .site-header .brand-sub-title{color:#6D28D9}
                     heroHighlight: "Скачивайте песни Suno",
                     heroRest: " легко с WavePulse",
                     heroDesc: "Приложение для Android, позволяющее работать со ссылками на аудио Suno, просматривать доступные аудиофайлы, скачивать их, сохранять в библиотеке и делиться ими.",
-                    downloadText: "Скачать APK",
+                    downloadText: "Скачать приложение сейчас",
+                    downloadMeta: "Android • Бесплатно • 5,6 МБ",
                     exploreText: "Посмотреть интерфейс",
                     showcaseTitle: "Посмотреть интерфейс",
                     showcaseSub: "Реальные скриншоты WavePulse на Android.",
@@ -1276,7 +1298,8 @@ html[data-theme="light"] .site-header .brand-sub-title{color:#6D28D9}
                     heroHighlight: "Téléchargez les chansons Suno",
                     heroRest: " facilement avec WavePulse",
                     heroDesc: "Une application Android permettant de gérer les liens audio Suno, parcourir les fichiers audio disponibles, les télécharger, les enregistrer dans la bibliothèque et les partager.",
-                    downloadText: "Télécharger l'APK",
+                    downloadText: "Télécharger l’application maintenant",
+                    downloadMeta: "Android • Gratuit • 5,6 Mo",
                     exploreText: "Découvrir l'interface",
                     showcaseTitle: "Découvrir l'interface",
                     showcaseSub: "Captures d'écran réelles de WavePulse sur Android.",
@@ -1346,7 +1369,8 @@ html[data-theme="light"] .site-header .brand-sub-title{color:#6D28D9}
                     heroHighlight: "Descarga canciones de Suno",
                     heroRest: " fácilmente con WavePulse",
                     heroDesc: "Una aplicación Android que te permite gestionar enlaces de audio de Suno, explorar los archivos de audio disponibles, descargarlos, guardarlos en la biblioteca y compartirlos.",
-                    downloadText: "Descargar APK",
+                    downloadText: "Descargar la aplicación ahora",
+                    downloadMeta: "Android • Gratis • 5,6 MB",
                     exploreText: "Explorar la interfaz",
                     showcaseTitle: "Explorar la interfaz",
                     showcaseSub: "Capturas reales de WavePulse en Android.",
@@ -1416,7 +1440,8 @@ html[data-theme="light"] .site-header .brand-sub-title{color:#6D28D9}
                     heroHighlight: "সুনো গান ডাউনলোড করুন",
                     heroRest: " WavePulse দিয়ে সহজে",
                     heroDesc: "এটি একটি অ্যান্ড্রয়েড অ্যাপ যা দিয়ে আপনি Suno অডিও লিংক নিয়ে কাজ করতে, উপলব্ধ অডিও ফাইল দেখতে, ডাউনলোড করে অ্যাপ লাইব্রেরিতে রাখতে এবং শেয়ার করতে পারবেন।",
-                    downloadText: "APK ডাউনলোড করুন",
+                    downloadText: "এখনই অ্যাপটি ডাউনলোড করুন",
+                    downloadMeta: "Android • ফ্রি • 5.6 MB",
                     exploreText: "অ্যাপ ইন্টারফেস দেখুন",
                     showcaseTitle: "অ্যাপ ইন্টারফেস দেখুন",
                     showcaseSub: "অ্যান্ড্রয়েডে WavePulse-এর আসল স্ক্রিনশট।",
@@ -1486,7 +1511,8 @@ html[data-theme="light"] .site-header .brand-sub-title{color:#6D28D9}
                     heroHighlight: "Suno گانے ڈاؤن لوڈ کریں",
                     heroRest: " WavePulse کے ساتھ آسانی سے",
                     heroDesc: "ایک اینڈرائیڈ ایپ جو بنیادی طور پر Suno گانے، اور سوشل میڈیا پلیٹ فارمز سے گانے اور آڈیو ڈاؤن لوڈ کر کے ایپ لائبریری میں محفوظ اور آسانی سے شیئر کرنے کے لیے ہے۔",
-                    downloadText: "APK ڈاؤن لوڈ کریں",
+                    downloadText: "ابھی ایپ ڈاؤن لوڈ کریں",
+                    downloadMeta: "اینڈرائیڈ • مفت • 5.6 MB",
                     exploreText: "ایپ کا انٹرفیس دیکھیں",
                     showcaseTitle: "ایپ کا انٹرفیس دیکھیں",
                     showcaseSub: "اینڈرائیڈ پر WavePulse کی اصل اسکرین شاٹس۔",
@@ -1556,7 +1582,8 @@ html[data-theme="light"] .site-header .brand-sub-title{color:#6D28D9}
                     heroHighlight: "Suno गाने डाउनलोड करें",
                     heroRest: " WavePulse के साथ आसानी से",
                     heroDesc: "एक Android ऐप जो मुख्य रूप से Suno गाने, साथ ही सोशल मीडिया प्लेटफ़ॉर्म से गाने और ऑडियो डाउनलोड करके ऐप लाइब्रेरी में सहेजने और आसानी से साझा करने के लिए है।",
-                    downloadText: "APK डाउनलोड करें",
+                    downloadText: "अभी ऐप डाउनलोड करें",
+                    downloadMeta: "Android • मुफ़्त • 5.6 MB",
                     exploreText: "ऐप इंटरफ़ेस देखें",
                     showcaseTitle: "ऐप इंटरफ़ेस देखें",
                     showcaseSub: "Android पर WavePulse के असली स्क्रीनशॉट।",
@@ -1626,7 +1653,8 @@ html[data-theme="light"] .site-header .brand-sub-title{color:#6D28D9}
                     heroHighlight: "Unduh Lagu Suno",
                     heroRest: " dengan Mudah bersama WavePulse",
                     heroDesc: "Aplikasi Android untuk mengunduh lagu Suno sebagai yang utama, serta lagu dan audio dari platform media sosial, menyimpannya di pustaka aplikasi, dan membagikannya dengan mudah.",
-                    downloadText: "Unduh APK",
+                    downloadText: "Unduh aplikasi sekarang",
+                    downloadMeta: "Android • Gratis • 5,6 MB",
                     exploreText: "Lihat Antarmuka Aplikasi",
                     showcaseTitle: "Lihat Antarmuka Aplikasi",
                     showcaseSub: "Tangkapan layar asli WavePulse di Android.",
@@ -1978,6 +2006,8 @@ html[data-theme="light"] .site-header .brand-sub-title{color:#6D28D9}
                 const chips=CHIPS[chosen]||CHIPS.en;
                 ["chipSuno","chipAudio","chipSocial","chipShare"].forEach((id,i)=>{const el=document.getElementById(id); if(el) el.textContent=chips[i];});
                 document.getElementById("downloadText").textContent = dict.downloadText;
+                document.getElementById("stickyDownloadText").textContent = dict.downloadText;
+                document.getElementById("downloadMeta").textContent = dict.downloadMeta;
                 document.getElementById("exploreText").textContent = dict.exploreText;
                 document.getElementById("showcaseTitle").textContent = dict.showcaseTitle;
                 document.getElementById("showcaseSub").textContent = dict.showcaseSub;
@@ -2051,9 +2081,13 @@ html[data-theme="light"] .site-header .brand-sub-title{color:#6D28D9}
             });
         })();
     </script>
+    <a href="https://github.com/Servicesgeneral/suno-songs-downloader/releases/download/v1.3.4/WavePulse-release.apk" class="btn-primary-apk sticky-download" id="stickyDownloadBtn" download="WavePulse-release.apk">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"></path><path d="m7 10 5 5 5-5"></path><path d="M5 21h14"></path></svg>
+        <span id="stickyDownloadText">حمّل التطبيق الآن</span>
+    </a>
     <script>
         // Track intent to download, not a completed download or installation.
-        document.getElementById('downloadBtn').addEventListener('click', function () {
+        document.querySelectorAll('#downloadBtn, #stickyDownloadBtn').forEach(function (btn) { btn.addEventListener('click', function () {
             var q = new URLSearchParams(window.location.search);
             gtag('event', 'apk_download_click', {
                 file_name: 'WavePulse-release.apk',
@@ -2063,7 +2097,7 @@ html[data-theme="light"] .site-header .brand-sub-title{color:#6D28D9}
                 campaign_name: q.get('utm_campaign') || '(not set)',
                 page_language: document.documentElement.lang || ''
             });
-        });
+        }); });
     </script>
     <script type="text/javascript"> var infolinks_pid = 3450562; var infolinks_wsid = 0; </script>
     <script type="text/javascript" src="//resources.infolinks.com/js/infolinks_main.js"></script>
